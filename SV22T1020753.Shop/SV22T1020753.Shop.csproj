@@ -1,0 +1,58 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Remove="wwwroot\lib\lib\adminlte\css\adminlte.css.map" />
+    <Content Remove="wwwroot\lib\lib\adminlte\css\adminlte.min.css.map" />
+    <Content Remove="wwwroot\lib\lib\adminlte\css\adminlte.rtl.css.map" />
+    <Content Remove="wwwroot\lib\lib\adminlte\css\adminlte.rtl.min.css.map" />
+    <Content Remove="wwwroot\lib\lib\adminlte\js\adminlte.js" />
+    <Content Remove="wwwroot\lib\lib\adminlte\js\adminlte.js.map" />
+    <Content Remove="wwwroot\lib\lib\adminlte\js\adminlte.min.js" />
+    <Content Remove="wwwroot\lib\lib\adminlte\js\adminlte.min.js.map" />
+    <Content Remove="wwwroot\lib\lib\bootstrap\bootstrap.bundle.min.js" />
+    <Content Remove="wwwroot\lib\lib\bootstrap\bootstrap.min.js" />
+    <Content Remove="wwwroot\lib\lib\bootstrap\fonts\bootstrap-icons.woff2" />
+    <Content Remove="wwwroot\lib\lib\font-awesome\css\font-awesome.css.map" />
+    <Content Remove="wwwroot\lib\lib\font-awesome\fonts\fontawesome-webfont.svg" />
+    <Content Remove="wwwroot\lib\lib\font-awesome\fonts\fontawesome-webfont.woff2" />
+    <Content Remove="wwwroot\lib\lib\overlay-scrollbars\overlayscrollbars.browser.es6.min.js" />
+    <Content Remove="wwwroot\lib\lib\popperjs\popper.min.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="wwwroot\lib\lib\adminlte\css\adminlte.css.map" />
+    <None Include="wwwroot\lib\lib\adminlte\css\adminlte.min.css.map" />
+    <None Include="wwwroot\lib\lib\adminlte\css\adminlte.rtl.css.map" />
+    <None Include="wwwroot\lib\lib\adminlte\css\adminlte.rtl.min.css.map" />
+    <None Include="wwwroot\lib\lib\adminlte\js\adminlte.js" />
+    <None Include="wwwroot\lib\lib\adminlte\js\adminlte.js.map" />
+    <None Include="wwwroot\lib\lib\adminlte\js\adminlte.min.js" />
+    <None Include="wwwroot\lib\lib\adminlte\js\adminlte.min.js.map" />
+    <None Include="wwwroot\lib\lib\bootstrap\bootstrap.bundle.min.js" />
+    <None Include="wwwroot\lib\lib\bootstrap\bootstrap.min.js" />
+    <None Include="wwwroot\lib\lib\bootstrap\fonts\bootstrap-icons.woff2" />
+    <None Include="wwwroot\lib\lib\font-awesome\css\font-awesome.css.map" />
+    <None Include="wwwroot\lib\lib\font-awesome\fonts\fontawesome-webfont.svg" />
+    <None Include="wwwroot\lib\lib\font-awesome\fonts\fontawesome-webfont.woff2" />
+    <None Include="wwwroot\lib\lib\overlay-scrollbars\overlayscrollbars.browser.es6.min.js" />
+    <None Include="wwwroot\lib\lib\popperjs\popper.min.js" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Dapper.MoCRUD" Version="1.0.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SV22T1020753.BusinessLayers\SV22T1020753.BusinessLayers.csproj" />
+    <ProjectReference Include="..\SV22T1020753.DataLayers\SV22T1020753.DataLayers.csproj" />
+    <ProjectReference Include="..\SV22T1020753.Models\SV22T1020753.Models.csproj" />
+  </ItemGroup>
+
+</Project>

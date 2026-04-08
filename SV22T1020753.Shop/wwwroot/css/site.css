@@ -1,0 +1,62 @@
+﻿#scrollToTop {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-color: #64646444;
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: opacity 0.3s, transform 0.3s;
+    z-index: 9999;
+}
+
+    #scrollToTop:hover {
+        background-color: #0056b3;
+        transform: translateY(-3px);
+    }
+
+/* Override bootstrap */
+.page-item .page-link {
+    border-radius: 0;
+}
+product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-img-wrapper {
+    height: 200px; /* Cố định chiều cao khung ảnh */
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f8f9fa;
+    overflow: hidden;
+}
+
+    .product-img-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Giữ tỷ lệ ảnh, cắt phần thừa để lấp đầy khung */
+    }
+
+.product-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 2; /* Cắt tên SP nếu quá 2 dòng */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}

@@ -1,0 +1,308 @@
+{
+  "format": 1,
+  "restore": {
+    "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Admin\\SV22T1020753.Admin.csproj": {}
+  },
+  "projects": {
+    "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Admin\\SV22T1020753.Admin.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Admin\\SV22T1020753.Admin.csproj",
+        "projectName": "SV22T1020753.Admin",
+        "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Admin\\SV22T1020753.Admin.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Admin\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\SV22T1020753.BusinessLayers.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\SV22T1020753.BusinessLayers.csproj"
+              },
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj"
+              },
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\SV22T1020753.BusinessLayers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\SV22T1020753.BusinessLayers.csproj",
+        "projectName": "SV22T1020753.BusinessLayers",
+        "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\SV22T1020753.BusinessLayers.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.BusinessLayers\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj"
+              },
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj",
+        "projectName": "SV22T1020753.DataLayers",
+        "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\SV22T1020753.DataLayers.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.DataLayers\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj": {
+                "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.72, )"
+            },
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.1.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj",
+        "projectName": "SV22T1020753.Models",
+        "projectPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\SV22T1020753.Models.csproj",
+        "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
+        "outputPath": "F:\\Lap_trinh_ung_dung_web\\SV22T1020753\\SV22T1020753.Models\\obj\\",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
+        "configFilePaths": [
+          "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.312/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,105 @@
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CopyComplete
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+D:\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CopyComplete
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T102.E14A628C.Up2Date
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T102.E14A628C.Up2Date
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CopyComplete
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.deps.json
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.AssemblyReference.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.GeneratedMSBuildEditorConfig.editorconfig
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfoInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.AssemblyInfo.cs
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.csproj.CoreCompileInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T102.E14A628C.Up2Date
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\refint\SV22T1020753.DataLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\SV22T1020753.DataLayers.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.DataLayers\obj\Release\net8.0\ref\SV22T1020753.DataLayers.dll

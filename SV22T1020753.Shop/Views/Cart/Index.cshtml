@@ -1,0 +1,173 @@
+﻿@model IEnumerable<SV22T1020753.Models.Catalog.Product>
+
+<div class="container mt-4 mb-5">
+
+    @* --- HIỂN THỊ THÔNG BÁO TỪ CONTROLLER (NẾU CÓ) --- *@
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success alert-dismissible fade show shadow-sm" role="alert">
+            <i class="fa fa-check-circle me-2"></i> @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+    @if (TempData["ErrorMessage"] != null)
+    {
+        <div class="alert alert-danger alert-dismissible fade show shadow-sm" role="alert">
+            <i class="fa fa-exclamation-triangle me-2"></i> @TempData["ErrorMessage"]
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+    }
+
+    @* --- PHẦN TIÊU ĐỀ VÀ NÚT TIẾP TỤC --- *@
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="fw-bold text-primary mb-0"><i class="fa fa-shopping-cart"></i> Giỏ hàng của bạn</h2>
+
+        @* Chỉ hiển thị nút này khi giỏ hàng CÓ sản phẩm *@
+        @if (Model != null && Model.Any())
+        {
+            <a href="/" class="btn btn-outline-secondary">
+                <i class="fa fa-reply"></i> Tiếp tục mua sắm
+            </a>
+        }
+    </div>
+
+    @if (Model == null || !Model.Any())
+    {
+        @* --- TRƯỜNG HỢP GIỎ HÀNG TRỐNG --- *@
+        <div class="alert alert-light text-center py-5 shadow-sm border">
+            <div class="mb-3">
+                <i class="fa fa-shopping-basket fa-5x text-muted" style="opacity: 0.3"></i>
+            </div>
+            <h4 class="text-muted">Giỏ hàng hiện đang trống!</h4>
+            <p>Bạn chưa có sản phẩm nào trong giỏ hàng.</p>
+            @* Nút này đóng vai trò dẫn khách quay lại mua sắm khi giỏ trống *@
+            <a href="/" class="btn btn-primary px-4 rounded-pill mt-2">
+                <i class="fa fa-shopping-bag me-2"></i> Quay lại cửa hàng ngay
+            </a>
+        </div>
+    }
+    else
+    {
+        @* --- TRƯỜNG HỢP GIỎ HÀNG CÓ SẢN PHẨM --- *@
+        <div class="card shadow-sm border-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th class="ps-3">Sản phẩm</th>
+                            <th class="text-end">Đơn giá</th>
+                            <th class="text-center" style="width: 160px;">Số lượng</th>
+                            <th class="text-end">Thành tiền</th>
+                            <th class="text-center">Xóa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr id="row-@item.ProductID">
+                                <td class="ps-3">
+                                    <span class="fw-bold text-dark">@item.ProductName</span>
+                                </td>
+                                <td class="text-end">@item.Price.ToString("N0") ₫</td>
+                                <td class="text-center">
+                                    <div class="input-group input-group-sm justify-content-center">
+                                        <input type="number" class="form-control text-center shadow-none"
+                                               value="@item.Quantity" min="1" style="max-width: 70px;"
+                                               onchange="updateCart(@item.ProductID, this.value)" />
+                                    </div>
+                                </td>
+                                <td class="text-end fw-bold text-primary">
+                                    <span id="item-total-@item.ProductID">@((item.Price * item.Quantity).ToString("N0"))</span> ₫
+                                </td>
+                                <td class="text-center">
+                                    <a href="~/Cart/RemoveFromCart?productId=@item.ProductID"
+                                       class="text-danger" title="Xóa món này"
+                                       onclick="return confirm('Xóa sản phẩm này khỏi giỏ hàng?')">
+                                        <i class="fa fa-trash-alt"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+
+            @* --- PHẦN FORM THANH TOÁN THÔNG TIN GIAO HÀNG --- *@
+            <div class="card-footer bg-light p-4 border-top">
+                <form action="~/Cart/Checkout" method="post">
+                    <h5 class="fw-bold mb-3 text-dark"><i class="fa fa-map-marker-alt text-danger me-2"></i> Thông tin giao hàng</h5>
+                    <div class="row mb-4">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <label class="form-label fw-bold">Tỉnh/Thành phố (*)</label>
+                            <select class="form-select" name="deliveryProvince" required>
+                                <option value="">-- Chọn tỉnh/thành phố --</option>
+                                @if (ViewBag.Provinces != null)
+                                {
+                                    foreach (var province in ViewBag.Provinces)
+                                    {
+                                        // Thay 'ProvinceName' bằng đúng tên thuộc tính trong class Province của bạn nếu cần
+                                        <option value="@province.ProvinceName">@province.ProvinceName</option>
+                                    }
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label class="form-label fw-bold">Địa chỉ nhận hàng (*)</label>
+                            <input type="text" name="deliveryAddress" class="form-control" required placeholder="Số nhà, tên đường, phường/xã..." />
+                        </div>
+                    </div>
+
+                    <div class="row align-items-center border-top pt-4">
+                        <div class="col-md-6">
+                            <p class="text-muted small mb-0">* Giá đã bao gồm thuế và các phí liên quan.</p>
+                        </div>
+                        <div class="col-md-6 text-end">
+                            <span class="me-3 text-muted">Tổng cộng:</span>
+                            <span class="fs-3 fw-bold text-danger" id="cart-total-amount">
+                                @Model.Sum(p => p.Price * p.Quantity).ToString("N0")
+                            </span> <span class="fs-5 text-danger fw-bold">₫</span>
+                            <div class="mt-3">
+                                <button type="submit" class="btn btn-success btn-lg px-5 rounded-pill shadow">
+                                    <i class="fa fa-check-circle me-2"></i> Xác nhận đặt hàng
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    }
+</div>
+
+@section Scripts {
+    <script>
+        function updateCart(id, qty) {
+            if (qty < 1) {
+                window.location.reload();
+                return;
+            }
+
+            $.ajax({
+                url: '/Cart/UpdateQuantityAjax',
+                type: 'POST',
+                data: { productId: id, quantity: qty },
+                success: function (res) {
+                    if (res.success) {
+                        // Cập nhật thành tiền từng dòng
+                        $(`#item-total-${id}`).text(res.itemTotal);
+                        // Cập nhật tổng tiền giỏ hàng
+                        $('#cart-total-amount').text(res.totalAmount);
+
+                        // Nếu sau khi cập nhật mà giỏ hàng trống thì reload
+                        if(res.cartCount === 0) {
+                            window.location.reload();
+                        }
+                    }
+                },
+                error: function() {
+                    alert("Không thể cập nhật số lượng. Vui lòng thử lại!");
+                }
+            });
+        }
+    </script>
+}

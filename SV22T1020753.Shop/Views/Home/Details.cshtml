@@ -1,0 +1,49 @@
+﻿@model SV22T1020753.Models.Catalog.Product
+@{
+    ViewBag.Title = "Chi tiết mặt hàng";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-md-5 mb-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body text-center">
+                    @{
+                        string imageUrl = string.IsNullOrEmpty(Model.Photo) ? "/images/no-image.png" : $"/images/products/{Model.Photo}";
+                    }
+                    <img src="@imageUrl" alt="@Model.ProductName" class="img-fluid rounded" style="max-height: 400px; object-fit: contain;">
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-7">
+            <h2 class="fw-bold text-dark">@Model.ProductName</h2>
+            <p class="text-muted mb-2">Mã mặt hàng: <strong>@Model.ProductID</strong></p>
+
+            <h3 class="text-danger fw-bold my-3">
+                @Model.Price.ToString("N0") đ
+            </h3>
+
+            <p class="mb-4 text-secondary">
+                @Model.ProductDescription
+            </p>
+
+            <hr />
+
+            <form action="~/Cart/AddToCart" method="post">
+
+                <input type="hidden" name="productId" value="@Model.ProductID" />
+
+                <div class="d-flex align-items-center mb-3">
+                    <label class="me-3 fw-bold">Số lượng:</label>
+                    <input type="number" name="quantity" value="1" min="1" class="form-control" style="width: 100px;" />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-lg fw-bold">
+                    <i class="fa fa-cart-plus me-2"></i> Thêm vào giỏ hàng
+                </button>
+            </form>
+
+        </div>
+    </div>
+</div>

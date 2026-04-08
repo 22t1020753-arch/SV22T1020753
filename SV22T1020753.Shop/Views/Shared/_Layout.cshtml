@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] SV22T1020753.Shop</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/SV22T1020753.Shop.styles.css" asp-append-version="true" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
+            <div class="container-fluid">
+                <a class="navbar-brand fw-bold text-primary" asp-area="" asp-controller="Home" asp-action="Index">🛒 MyShop</a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+
+                        </li>
+                    </ul>
+
+                    <ul class="navbar-nav d-flex align-items-center">
+
+                        <li class="nav-item me-3">
+                            <a href="~/Cart" class="btn btn-outline-primary btn-sm">
+                                <i class="fa fa-shopping-cart"></i> Giỏ hàng
+                            </a>
+                        </li>
+
+                        @using System.Security.Claims
+@using LiteCommerce.Shop
+
+                        @if (User.Identity.IsAuthenticated)
+                        {
+                            var userData = User.GetUserData();      
+                            var email = userData?.Email ?? "";
+
+                            var displayName = email.Contains("@") ? email.Split('@')[0] : "Khách hàng";
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle text-dark fw-bold" href="#" id="userDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                    <i class="fa fa-user-circle text-primary"></i> Xin chào, @displayName!
+                                </a>
+                                <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 mt-2" aria-labelledby="userDropdown">
+                                    <li><a class="dropdown-item" href="/Account/Profile"><i class="fa fa-id-card me-2 text-secondary"></i>Thông tin cá nhân</a></li>
+                                    <li><a class="dropdown-item" href="/Account/ChangePassword"><i class="fa fa-key me-2 text-secondary"></i>Đổi mật khẩu</a></li>
+                                    <li>
+                                        <a class="dropdown-item" href="~/Order">
+                                            <i class="fa fa-history me-2"></i> Lịch sử đặt hàng
+                                        </a>
+                                    </li>
+                                    <li><hr class="dropdown-divider"></li>
+                                    <li><a class="dropdown-item text-danger fw-bold" href="/Account/Logout"><i class="fa fa-sign-out-alt me-2"></i>Đăng xuất</a></li>
+                                </ul>
+                            </li>
+                        }
+                        else
+                        {
+                            <li class="nav-item">
+                                <a class="nav-link text-dark" href="/Account/Login">Đăng nhập</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="btn btn-primary btn-sm ms-2" href="/Account/Register">Đăng ký ngay</a>
+                            </li>
+                        }
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="bg-dark text-light pt-5 pb-4 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="fw-bold text-primary mb-3"><i class="fa fa-shopping-bag me-2"></i>MyShop</h5>
+                    <p class="text-white-50 small">
+                        MyShop là hệ thống cửa hàng trực tuyến cung cấp các sản phẩm chất lượng cao với giá cả hợp lý. Chúng tôi luôn cam kết mang lại trải nghiệm mua sắm tuyệt vời nhất cho bạn.
+                    </p>
+                </div>
+
+                <div class="col-md-3 mb-4">
+                    <h5 class="fw-bold mb-3 text-white">Liên kết nhanh</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="/" class="text-white-50 text-decoration-none"><i class="fa fa-angle-right me-2"></i>Trang chủ</a></li>
+
+                    </ul>
+                </div>
+
+                <div class="col-md-5 mb-4">
+                    <h5 class="fw-bold mb-3 text-white">Liên hệ với chúng tôi</h5>
+                    <ul class="list-unstyled small text-white-50">
+                        <li class="mb-2"><i class="fa fa-map-marker-alt me-2 text-primary"></i> 77 Nguyễn Huệ, TP. Huế, Việt Nam</li>
+                        <li class="mb-2"><i class="fa fa-phone-alt me-2 text-primary"></i> Hotline: 0123 456 789</li>
+                        <li class="mb-2"><i class="fa fa-envelope me-2 text-primary"></i> Email: 22t1020753@husc.edu.vn</li>
+                    </ul>
+
+                    <div class="mt-3">
+                        <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle me-2 text-white" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle me-2 text-white" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle me-2 text-white" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="btn btn-outline-secondary btn-sm rounded-circle text-white" title="Youtube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="border-secondary my-3" />
+
+            <div class="row align-items-center small">
+                <div class="col-md-6 text-center text-md-start text-white-50 mb-2 mb-md-0">
+                    &copy; 2024 - Bản quyền thuộc về <strong class="text-white">SV22T1020753.Shop</strong>
+                </div>
+                <div class="col-md-6 text-center text-md-end text-white-50">
+                    Thiết kế và phát triển bởi <span class="text-primary fw-bold">SV22T1020753</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,83 @@
+﻿@model IEnumerable<SV22T1020753.Models.Sales.OrderViewInfo>
+@{
+    ViewData["Title"] = "Lịch sử mua hàng";
+}
+
+<div class="container mt-4 mb-5">
+    <h3 class="fw-bold text-primary mb-4"><i class="fa fa-history me-2"></i> Lịch sử đơn hàng của bạn</h3>
+
+    @if (Model == null || !Model.Any())
+    {
+        <div class="alert alert-info text-center py-5">
+            <i class="fa fa-box-open fa-3x mb-3 text-muted"></i>
+            <h5>Bạn chưa có đơn hàng nào!</h5>
+            <a href="/" class="btn btn-primary mt-2">Đi mua sắm ngay</a>
+        </div>
+    }
+    else
+    {
+        <div class="card shadow-sm border-0">
+            <div class="table-responsive">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr>
+                            <th>Mã ĐH</th>
+                            <th>Ngày đặt</th>
+                            <th>Nơi giao</th>
+                            <th>Trạng thái</th>
+                            <th class="text-center">Thao tác</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-bold text-dark">#@item.OrderID</td>
+                                <td>@item.OrderTime.ToString("dd/MM/yyyy HH:mm")</td>
+                                <td>@item.DeliveryProvince</td>
+                                <td>
+
+                                    @using SV22T1020753.Models.Sales
+
+                            @if (item.Status == OrderStatusEnum.New)
+                                    {
+                                        <span class="badge bg-warning text-dark">Chờ duyệt</span>
+                                    }
+                                    else if (item.Status == OrderStatusEnum.Accepted)
+                                    {
+                                        <span class="badge bg-info text-dark">Đã duyệt</span>
+                                    }
+                                    else if (item.Status == OrderStatusEnum.Shipping)
+                                    {
+                                        <span class="badge bg-primary">Đang giao</span>
+                                    }
+                                    else if (item.Status == OrderStatusEnum.Completed)
+                                    {
+                                        <span class="badge bg-success">Hoàn tất</span>
+                                    }
+                                    else if (item.Status == OrderStatusEnum.Cancelled)
+                                    {
+                                        <span class="badge bg-danger">Đã hủy</span>
+                                    }
+                                    else if (item.Status == OrderStatusEnum.Rejected)
+                                    {
+                                        <span class="badge bg-secondary">Bị từ chối</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-dark">Không rõ</span>
+                                    }
+                                </td>
+                                <td class="text-center">
+                                    <a href="~/Order/Details/@item.OrderID" class="btn btn-sm btn-outline-primary">
+                                        <i class="fa fa-eye"></i> Xem
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+</div>

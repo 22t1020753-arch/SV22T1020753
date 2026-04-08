@@ -1,0 +1,77 @@
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+D:\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\OneDrive\Documents\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+F:\New folder\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\Admin\Study\VS\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+C:\Users\lab\Downloads\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.deps.json
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\bin\Release\net8.0\SV22T1020753.Models.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.GeneratedMSBuildEditorConfig.editorconfig
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfoInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.AssemblyInfo.cs
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.csproj.CoreCompileInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\refint\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\SV22T1020753.Models.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.Models\obj\Release\net8.0\ref\SV22T1020753.Models.dll

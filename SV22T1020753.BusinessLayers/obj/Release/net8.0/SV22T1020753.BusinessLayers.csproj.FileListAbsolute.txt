@@ -1,0 +1,17 @@
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.BusinessLayers.deps.json
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.BusinessLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.BusinessLayers.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.DataLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.Models.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.DataLayers.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\bin\Release\net8.0\SV22T1020753.Models.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.csproj.AssemblyReference.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.GeneratedMSBuildEditorConfig.editorconfig
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.AssemblyInfoInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.AssemblyInfo.cs
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.csproj.CoreCompileInputs.cache
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T102.4E372E4B.Up2Date
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\refint\SV22T1020753.BusinessLayers.dll
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\SV22T1020753.BusinessLayers.pdb
+F:\Lap_trinh_ung_dung_web\SV22T1020753\SV22T1020753.BusinessLayers\obj\Release\net8.0\ref\SV22T1020753.BusinessLayers.dll

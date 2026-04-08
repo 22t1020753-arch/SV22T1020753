@@ -1,0 +1,71 @@
+﻿@{
+    ViewBag.Title = "Đăng ký tài khoản";
+}
+
+<div class="container mt-5 mb-5">
+    <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-6">
+            <div class="card shadow-sm border-0 rounded-3">
+                <div class="card-body p-4 p-md-5">
+                    <div class="text-center mb-4">
+                        <h3 class="fw-bold text-success">ĐĂNG KÝ TÀI KHOẢN</h3>
+                        <p class="text-muted small">Điền thông tin bên dưới để tạo tài khoản</p>
+                    </div>
+
+                    @Html.ValidationSummary("", new { @class = "text-danger small mb-3" })
+
+                    <form action="~/Account/Register" method="post">
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Tên đăng nhập (Email)</label>
+                            <input type="email" name="CustomerName" class="form-control" placeholder="VD: nguyenvan@gmail.com" required autofocus />
+
+                            <input type="hidden" name="Email" id="hiddenEmail" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Mật khẩu</label>
+                            <input type="password" name="Password" class="form-control" placeholder="Tạo mật khẩu (Ít nhất 6 ký tự)" required minlength="6" />
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label fw-bold">Số điện thoại</label>
+                            <input type="text" name="Phone" class="form-control" placeholder="VD: 0912345xxx" required />
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-5 mb-3">
+                                <label class="form-label fw-bold">Tỉnh / Thành phố</label>
+                                <select class="form-select" name="Province" required>
+                                    <option value="">-- Chọn Tỉnh/Thành --</option>
+                                    @if (ViewBag.Provinces != null)
+                                    {
+                                        foreach (var item in ViewBag.Provinces)
+                                        {
+                                            <option value="@item.ProvinceName">@item.ProvinceName</option>
+                                        }
+                                    }
+                                </select>
+                            </div>
+
+                            <div class="col-md-7 mb-4">
+                                <label class="form-label fw-bold">Địa chỉ chi tiết</label>
+                                <input type="text" name="Address" class="form-control" placeholder="Số nhà, ngõ, đường..." required />
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100 fw-bold py-2"
+                                onclick="document.getElementById('hiddenEmail').value = document.getElementsByName('CustomerName')[0].value;">
+                            Xác nhận Đăng ký
+                        </button>
+
+                    </form>
+
+                    <div class="text-center mt-4 pt-2 border-top">
+                        <p class="small mb-0">Đã có tài khoản? <a href="~/Account/Login" class="text-decoration-none fw-bold text-success">Đăng nhập tại đây</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

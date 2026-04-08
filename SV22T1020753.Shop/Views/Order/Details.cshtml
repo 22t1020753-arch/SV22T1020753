@@ -1,0 +1,76 @@
+﻿@model SV22T1020753.Models.Sales.OrderViewInfo
+@using SV22T1020753.Models.Sales
+@{
+    ViewData["Title"] = "Chi tiết đơn hàng #" + Model.OrderID;
+    var details = ViewBag.OrderDetails as IEnumerable<SV22T1020753.Models.Sales.OrderDetailViewInfo>;
+}
+
+<div class="container mt-4 mb-5">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h3 class="fw-bold text-primary mb-0"><i class="fa fa-receipt me-2"></i> Chi tiết đơn hàng #@Model.OrderID</h3>
+        <a href="~/Order/Index" class="btn btn-outline-secondary"><i class="fa fa-arrow-left"></i> Quay lại</a>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-header bg-white fw-bold">Thông tin nhận hàng</div>
+                <div class="card-body">
+                    <p class="mb-1"><strong>Khách hàng:</strong> @Model.CustomerName</p>
+                    <p class="mb-1"><strong>Địa chỉ:</strong> @Model.DeliveryAddress, @Model.DeliveryProvince</p>
+                    <p class="mb-1"><strong>Ngày đặt:</strong> @Model.OrderTime.ToString("dd/MM/yyyy HH:mm")</p>
+                    <p class="mb-1">
+                        <strong>Trạng thái:</strong>
+                        <span class="fw-bold text-primary">
+                            @(Model.Status == OrderStatusEnum.New ? "Chờ duyệt" :
+                                                        Model.Status == OrderStatusEnum.Accepted ? "Đã duyệt" :
+                                                        Model.Status == OrderStatusEnum.Shipping ? "Đang giao" :
+                                                        Model.Status == OrderStatusEnum.Completed ? "Hoàn tất" :
+                                                        "Đã hủy/Từ chối")
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8 mb-4">
+            <div class="card shadow-sm">
+                <div class="card-header bg-white fw-bold">Sản phẩm đã đặt</div>
+                <div class="table-responsive">
+                    <table class="table align-middle mb-0">
+                        <thead class="table-light">
+                            <tr>
+                                <th>Sản phẩm</th>
+                                <th class="text-end">Đơn giá</th>
+                                <th class="text-center">Số lượng</th>
+                                <th class="text-end">Thành tiền</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @if (details != null)
+                            {
+                                foreach (var item in details)
+                                {
+                                    <tr>
+                                        <td>@item.ProductName</td>
+                                        <td class="text-end">@item.SalePrice.ToString("N0") ₫</td>
+                                        <td class="text-center">@item.Quantity</td>
+                                        <td class="text-end fw-bold">@((item.SalePrice * item.Quantity).ToString("N0")) ₫</td>
+                                    </tr>
+                                }
+                            }
+                        </tbody>
+                        <tfoot class="bg-light">
+                            <tr>
+                                <td colspan="3" class="text-end fw-bold">Tổng cộng:</td>
+                                <td class="text-end fw-bold text-danger fs-5">
+                                    @(details?.Sum(x => x.SalePrice * x.Quantity).ToString("N0")) ₫
+                                </td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

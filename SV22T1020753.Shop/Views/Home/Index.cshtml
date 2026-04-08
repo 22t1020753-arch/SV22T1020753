@@ -1,0 +1,115 @@
+﻿@model SV22T1020753.Models.Common.PagedResult<SV22T1020753.Models.Catalog.Product>
+
+<div class="container mt-4 mb-5">
+    <div class="text-center mb-5">
+        <h2 class="fw-bold text-uppercase text-primary">
+            <i class="fa fa-shopping-bag me-2"></i> Cửa Hàng Tạp Hóa
+        </h2>
+    </div>
+
+    <div class="row justify-content-center mb-5">
+        <div class="col-md-10">
+            <form id="formSearch" method="get" action="/Home/Index" class="bg-white p-4 rounded shadow-sm">
+                <div class="row g-3">
+
+                    <div class="col-md-3">
+                        <label class="form-label text-muted small fw-bold">Danh mục sản phẩm</label>
+                        <select name="categoryId" class="form-select">
+                            <option value="0">-- Tất cả --</option>
+                            @if (ViewBag.Categories != null)
+                            {
+                                foreach (var cat in ViewBag.Categories)
+                                {
+                                    if (cat.CategoryID == ViewBag.CategoryID)
+                                    {
+                                        <option value="@cat.CategoryID" selected>@cat.CategoryName</option>
+                                    }
+                                    else
+                                    {
+                                        <option value="@cat.CategoryID">@cat.CategoryName</option>
+                                    }
+                                }
+                            }
+                        </select>
+                    </div>
+
+                    <div class="col-md-4">
+                        <label class="form-label text-muted small fw-bold">Khoảng giá (VNĐ)</label>
+                        <div class="input-group">
+                            <input type="number" name="minPrice" class="form-control" placeholder="Từ..." value="@ViewBag.MinPrice" min="0">
+                            <span class="input-group-text">-</span>
+                            <input type="number" name="maxPrice" class="form-control" placeholder="Đến..." value="@ViewBag.MaxPrice" min="0">
+                        </div>
+                    </div>
+
+                    <div class="col-md-5">
+                        <label class="form-label text-muted small fw-bold">Tên sản phẩm</label>
+                        <div class="input-group">
+                            <input type="text" name="searchValue" class="form-control" placeholder="Nhập từ khóa..." value="@ViewBag.SearchValue">
+                            <button class="btn btn-primary px-4" type="submit">
+                                <i class="fa fa-search"></i> Tìm
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="row">
+        @if (Model.DataItems != null && Model.DataItems.Any())
+        {
+            foreach (var item in Model.DataItems)
+            {
+                <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                    <div class="card h-100 shadow-sm border-0" style="transition: transform 0.3s; cursor: pointer;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <div class="p-3 d-flex align-items-center justify-content-center" style="height: 220px; background: #f8f9fa;">
+                            <img src="~/images/products/@item.Photo" alt="@item.ProductName" style="max-width: 100%; max-height: 100%; object-fit: contain;" onerror="this.src='/images/no-image.png'" />
+                        </div>
+                        <div class="card-body d-flex flex-column text-center">
+                            <h6 class="fw-bold mb-2 text-truncate" title="@item.ProductName">@item.ProductName</h6>
+                            <p class="text-muted small mb-2">ĐVT: @item.Unit</p>
+
+                            <div class="mt-auto">
+                                <h5 class="text-danger fw-bold mb-3">@item.Price.ToString("N0") ₫</h5>
+                                <a href="/Home/Details/@item.ProductID" class="btn btn-outline-primary w-100 rounded-pill">Xem chi tiết</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            }
+        }
+        else
+        {
+            <div class="col-12 text-center py-5">
+                <h4 class="text-muted">Không tìm thấy sản phẩm nào phù hợp!</h4>
+            </div>
+        }
+    </div>
+
+    @if (Model.PageCount > 1)
+    {
+        <div class="mt-4">
+            <ul class="pagination justify-content-center">
+                @foreach (var p in Model.GetDisplayPages())
+                {
+                    if (p.IsCurrent)
+                    {
+                        <li class="page-item active"><span class="page-link">@p.Page</span></li>
+                    }
+                    else if (p.IsEllipsis)
+                    {
+                        <li class="page-item disabled"><span class="page-link">...</span></li>
+                    }
+                    else
+                    {
+                        <li class="page-item">
+                            <a class="page-link" href="/Home/Index?page=@p.Page&searchValue=@ViewBag.SearchValue&categoryId=@ViewBag.CategoryID&minPrice=@ViewBag.MinPrice&maxPrice=@ViewBag.MaxPrice">@p.Page</a>
+                        </li>
+                    }
+                }
+            </ul>
+        </div>
+    }
+</div>
